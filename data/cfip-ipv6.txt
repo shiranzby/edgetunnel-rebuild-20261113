@@ -1,22 +1,27 @@
-[2a06:98c1:3101::6812:21b5]:443#cfhub 全国 ECH 1045ms | cfhub 电信 ECH 1045ms | cfhub 教育网 ECH 324ms
-[2606:4700:20::ac43:465c]:443#cfhub 全国 ECH 835ms | cfhub 联通 ECH 835ms | cfhub 国内云厂商 ECH 719ms
-[2a06:98c1:3100::6812:29be]:443#cfhub 全国 ECH 1007ms | cfhub 电信 ECH 1007ms | cfhub 教育网 ECH 329ms
-[2606:4700:3037::ac43:8252]:443#cfhub 全国 ECH 892ms | cfhub 国内云厂商 ECH 849ms
-[2606:4700:440b::db5c:5659]:443#cfhub 全国 ECH 1054ms | cfhub 电信 ECH 1054ms | cfhub 联通 ECH 844ms
-[2606:4700:4409::ac40:9a4b]:443#cfhub 全国 ECH 1027ms | cfhub 电信 ECH 1027ms | cfhub 联通 ECH 888ms
-[2606:4700:440a::24a5:86c5]:443#cfhub 电信 ECH 949ms
-[2606:4700:3035::ac43:be8d]:443#cfhub 电信 ECH 874ms
-[2606:4700:3034::ac43:ac9b]:443#cfhub 联通 ECH 845ms
-[2606:4700:440b::93b1:8184]:443#cfhub 联通 ECH 859ms
-[2606:4700:20::681a:add]:443#cfhub 联通 ECH 881ms
-[2606:4700:9640::e37c:4876]:443#cfhub 移动 ECH 293ms
-[2606:4700:9645::cdda:2df6]:443#cfhub 移动 ECH 343ms
-[2606:4700:9644::d17b:1357]:443#cfhub 移动 ECH 300ms
-[2606:4700:99e0::1c98:db00]:443#cfhub 移动 ECH 337ms
-[2a06:98c1:3103::ac40:9052]:443#cfhub 教育网 ECH 300ms
-[2606:4700:9ad6::cfec:e07a]:443#cfhub 教育网 ECH 336ms
-[2606:4700:20::681a:43c]:443#cfhub 教育网 ECH 327ms
-[2606:4700:9a98::56d2:5ff7]:443#cfhub 教育网 ECH 342ms
-[2606:4700:3030::6815:59b5]:443#cfhub 国内云厂商 ECH 810ms
-[2606:4700:3033::6815:37e5]:443#cfhub 国内云厂商 ECH 788ms
-[2606:4700:20::681a:725]:443#cfhub 国内云厂商 ECH 831ms
+[2606:4700:440a::c4f:545f]:443#cfhub 电信 ECH 387ms
+[2a06:98c1:3100::6812:29be]:443#cfhub 电信 ECH 396ms
+[2606:4700:4409::2056:8407]:443#cfhub 电信 ECH 336ms
+[2606:4700:4409::7bcc:48cb]:443#cfhub 电信 ECH 418ms
+[2606:4700:3031::ac43:bb91]:443#cfhub 联通 ECH 593ms
+[2606:4700:440a::beb:ce5]:443#cfhub 联通 ECH 604ms
+[2606:4700:10::6814:1c4a]:443#cfhub 联通 ECH 601ms
+[2606:4700:4409::ac40:959f]:443#cfhub 联通 ECH 605ms
+[2606:4700:440c::e491:2e46]:443#cfhub 联通 ECH 597ms
+[2a06:98c1:310d::6812:230f]:443#cfhub 联通 ECH 603ms
+[2606:4700:83b2::ac14:7f4]:443#cfhub 移动 ECH 420ms
+[2606:4700:83b6::5e66:d1e8]:443#cfhub 移动 ECH 391ms
+[2606:4700:83b3::71c7:404]:443#cfhub 移动 ECH 369ms
+[2606:4700:83b5::1bb:131a]:443#cfhub 移动 ECH 386ms
+[2606:4700:83b5::36ab:99eb]:443#cfhub 移动 ECH 379ms
+[2606:4700:83b7::61ac:e313]:443#cfhub 移动 ECH 362ms
+[2606:4700:9649::f535:70a]:443#cfhub 教育网 ECH 285ms
+[2606:4700:91b7::1f22:d88e]:443#cfhub 教育网 ECH 297ms
+[2606:4700:9a63::fd86:a0bc]:443#cfhub 教育网 ECH 295ms
+[2606:4700:9761::4cf4:23bf]:443#cfhub 教育网 ECH 288ms
+[2606:4700:440a::a950:c22]:443#cfhub 教育网 ECH 300ms
+[2606:4700::6813:ae44]:443#cfhub 教育网 ECH 297ms
+[2606:4700:4406::c078:a23f]:443#cfhub 国内云厂商 ECH 336ms
+[2a06:98c1:3100::9846:aa1a]:443#cfhub 国内云厂商 ECH 375ms
+[2606:4700:4700::c8b6:e3d0]:443#cfhub 国内云厂商 ECH 377ms
+[2606:4700:440b::76ac:db79]:443#cfhub 国内云厂商 ECH 376ms
+[2606:4700:4406::3270:41e7]:443#cfhub 国内云厂商 ECH 381ms
